@@ -1,3 +1,2 @@
-No compiled DLL is shipped in this source package.
-Run BUILD_WINDOWS.cmd from the HotwifeRJW folder. It compiles new sources
-and copies the NEW DLL here. Do not use the old DLL from the original archive.
+Run build.bat from the mod root using .NET 10 SDK before installing.
+The old DLL was removed because it does not contain the fixes.
