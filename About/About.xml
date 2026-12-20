@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>HotwifeRJW</name><author>betaforher</author><packageId>betaforher.hotwiferjw</packageId>
+  <modVersion>2.1.1</modVersion>
   <supportedVersions><li>1.7</li></supportedVersions>
-  <description>RimWorld 1.7 relationship and personality mod with Hotwife/Bull relationships, witness reactions integrated into ElToro Sex Reactions, Acceptance, Corruption progression, and negotiated relationships.</description>
+  <description>Adults only. Optional integration with Shame and Desire Core + Infidelity (0.9.2). RimWorld 1.7 relationship and personality mod with Hotwife/Bull relationships, witness reactions integrated into ElToro Sex Reactions, Acceptance, Corruption progression, and negotiated relationships.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName></li>
     <li><packageId>rim.job.world</packageId><displayName>RimJobWorld</displayName></li>
@@ -12,5 +13,5 @@
     <li><packageId>Ludeon.RimWorld.Ideology</packageId><displayName>Ideology</displayName></li>
     <li><packageId>rjw.sexperience.ideology</packageId><displayName>RJW Sexperience Ideology</displayName></li>
   </modDependencies>
-  <loadAfter><li>brrainz.harmony</li><li>rim.job.world</li><li>rjw.quirks</li><li>ElToro.SexReaction</li><li>ElToro.SexReaction.SI</li></loadAfter>
+  <loadAfter><li>brrainz.harmony</li><li>rim.job.world</li><li>rjw.quirks</li><li>ElToro.SexReaction</li><li>ElToro.SexReaction.SI</li><li>rjw.sexperience</li><li>rjw.sexperience.ideology</li><li>eagleowl.sd.core</li><li>eagleowl.sd.infidelity</li></loadAfter>
 </ModMetaData>

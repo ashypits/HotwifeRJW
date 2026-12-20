@@ -4,4 +4,13 @@
   <TraitDef><defName>HW_Hotwife</defName><degreeDatas><li><label>hotwife</label><description>Actively seeks freedom in intimate relationships, even while committed.</description></li></degreeDatas><commonality>0</commonality><conflictingTraits><li>HW_Awakened</li></conflictingTraits></TraitDef>
   <TraitDef><defName>HW_Bull</defName><degreeDatas><li><label>bull</label><description>Comfortable initiating intimacy with partners already in a relationship.</description></li></degreeDatas><commonality>0</commonality></TraitDef>
   <TraitDef><defName>HW_TrophyWife</defName><degreeDatas><li><label>trophy wife</label><description>Strikingly beautiful and increasingly open to unconventional relationships.</description><statOffsets><PawnBeauty>3</PawnBeauty></statOffsets></li></degreeDatas><commonality>0</commonality></TraitDef>
+  <TraitDef>
+    <defName>HW_Cuckold</defName>
+    <commonality>0</commonality>
+    <degreeDatas><li>
+      <label>Cuckold</label>
+      <description>He is willing to discuss giving his partner freedom. Even when he enjoys sharing, he sometimes wonders whether he is enough for her.</description>
+    </li></degreeDatas>
+    <conflictingTraits><li>HW_Bull</li></conflictingTraits>
+  </TraitDef>
 </Defs>

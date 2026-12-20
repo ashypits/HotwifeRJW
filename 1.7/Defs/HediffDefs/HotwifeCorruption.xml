@@ -3,17 +3,17 @@
   <HediffDef>
     <defName>HW_Corruption</defName>
     <label>corruption</label>
-    <description>Tracks a HotWife's changing preferences. Reaching maximum progress unlocks relationship acceptance discussions.</description>
+    <description>Tracks a HotWife's changing preferences. At 40% she develops the Hotwife trait. At 100% she can gain the HotWife quirk.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <stages>
-      <li><minSeverity>0</minSeverity><label>unsatisfied</label></li>
-      <li><minSeverity>0.15</minSeverity><label>curious</label></li>
-      <li><minSeverity>0.30</minSeverity><label>tempted</label></li>
-      <li><minSeverity>0.45</minSeverity><label>testing</label></li>
-      <li><minSeverity>0.60</minSeverity><label>fallen</label></li>
-      <li><minSeverity>0.75</minSeverity><label>unfaithful</label></li>
-      <li><minSeverity>0.90</minSeverity><label>corrupted</label></li>
+      <li><minSeverity>0</minSeverity><label>innocent</label></li>
+      <li><minSeverity>0.1</minSeverity><label>curious</label></li>
+      <li><minSeverity>0.2</minSeverity><label>tempted</label></li>
+      <li><minSeverity>0.4</minSeverity><label>hotwife</label></li>
+      <li><minSeverity>0.6</minSeverity><label>adventurous</label></li>
+      <li><minSeverity>0.75</minSeverity><label>experienced</label></li>
+      <li><minSeverity>0.9</minSeverity><label>fully corrupted</label></li>
     </stages>
   </HediffDef>
 </Defs>

@@ -6,10 +6,11 @@
     <reportString>discusses relationships with TargetA</reportString>
     <casualInterruptible>true</casualInterruptible>
   </JobDef>
+  <!-- Retain this legacy ID so a queued job can finish without interpreting it as an agreement. -->
   <JobDef>
     <defName>FWQ_FamilyCheckIn</defName>
-    <driverClass>FamilyWitnessQuirks.JobDriver_FamilyCheckIn</driverClass>
-    <reportString>approaches to talk with a relative.</reportString>
+    <driverClass>HotwifeRJW.Relationships.JobDriver_RelationshipConversation</driverClass>
+    <reportString>talking to a relative.</reportString>
     <casualInterruptible>true</casualInterruptible>
   </JobDef>
 </Defs>

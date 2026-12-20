@@ -1,0 +1,20 @@
+<Defs>
+  <ThoughtDef><defName>HW_Bittersweet</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>a pang of inadequacy</label><description>I wanted her to enjoy herself. Still, it hurts to think someone else gave her what I could not.</description><baseMoodEffect>-3</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_AgreedUnease</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>adjusting to our agreement</label><description>We agreed to this. I still need time to get used to seeing it.</description><baseMoodEffect>-3</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_Doubts</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>doubting our agreement</label><description>I gave my word, but I want us to talk about our arrangement again.</description><baseMoodEffect>-6</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_MixedFeelings</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>mixed feelings</label><description>Part of me enjoyed it. I wish we had talked about it first.</description><baseMoodEffect>-2</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_FreedomThrill</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>enjoyed the adventure</label><description>I enjoyed a moment of freedom.</description><baseMoodEffect>5</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_PregnancyShared</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>my partner is expecting someone else's child</label><description>I need time to take in the news of her pregnancy.</description><baseMoodEffect>-3</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef><defName>HW_Honesty</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>an honest conversation</label><description>It was difficult to hear, but I appreciate the honesty.</description><baseMoodEffect>2</baseMoodEffect></li></stages></ThoughtDef>
+  <ThoughtDef>
+    <defName>HW_BirthShared</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>2</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages><li>
+      <label>my partner gave birth to someone else's child</label>
+      <description>The baby is here. I have mixed feelings about another man being the father.</description>
+      <baseMoodEffect>-3</baseMoodEffect>
+    </li></stages>
+  </ThoughtDef>
+</Defs>

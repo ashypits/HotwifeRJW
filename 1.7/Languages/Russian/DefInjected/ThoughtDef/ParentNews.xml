@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HW_PregnancyHusbandMood.stages.0.label>моя любимая беременна от другого</HW_PregnancyHusbandMood.stages.0.label>
+  <HW_BirthHusbandMood.stages.0.label>моя любимая родила от другого</HW_BirthHusbandMood.stages.0.label>
+  <HW_PregnancyHusbandToWife.stages.0.label>ждёт ребёнка от другого</HW_PregnancyHusbandToWife.stages.0.label>
+  <HW_PregnancyHusbandToFather.stages.0.label>моя любимая беременна от него</HW_PregnancyHusbandToFather.stages.0.label>
+  <HW_BirthHusbandToWife.stages.0.label>родила от другого</HW_BirthHusbandToWife.stages.0.label>
+  <HW_BirthHusbandToFather.stages.0.label>моя любимая родила от него</HW_BirthHusbandToFather.stages.0.label>
+  <HW_PregnancyShared.stages.0.label>моя партнёрша ждёт ребёнка от другого</HW_PregnancyShared.stages.0.label>
+  <HW_PregnancyShared.stages.0.description>Мне нужно время, чтобы привыкнуть к мысли о её беременности.</HW_PregnancyShared.stages.0.description>
+  <HW_BirthShared.stages.0.label>моя партнёрша родила от другого</HW_BirthShared.stages.0.label>
+  <HW_BirthShared.stages.0.description>Малыш родился. Я рад за неё, но мне всё ещё горько, что отец ребёнка не я.</HW_BirthShared.stages.0.description>
+</LanguageData>

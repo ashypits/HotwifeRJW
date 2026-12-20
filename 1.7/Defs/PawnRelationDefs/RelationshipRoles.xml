@@ -7,7 +7,6 @@
     <labelFemale>HotWife</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_CuckoldPartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_CuckoldPartner</defName>
@@ -15,7 +14,6 @@
     <labelFemale>Cuckold</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_HotWifePartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_Mistress</defName>
@@ -23,15 +21,13 @@
     <labelFemale>Mistress</labelFemale>
     <importance>21</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_Bull</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_Bull</defName>
     <label>Bull</label>
     <labelFemale>Bull</labelFemale>
     <importance>21</importance>
-    <opinionOffset>20</opinionOffset>
-    <inverse>RCQ_Mistress</inverse>
+    <opinionOffset>0</opinionOffset>
   </PawnRelationDef>
 
   <!-- Семейные роли (перенесены сюда) -->
@@ -41,7 +37,6 @@
     <labelFemale>HotMom</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_CuckSonPartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_CuckSonPartner</defName>
@@ -49,7 +44,6 @@
     <labelFemale>CuckSon</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_HotMomPartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_HotAuntiePartner</defName>
@@ -57,7 +51,6 @@
     <labelFemale>HotAuntie</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_CuckNephewPartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_CuckNephewPartner</defName>
@@ -65,7 +58,6 @@
     <labelFemale>CuckNephew</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_HotAuntiePartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_HotSisPartner</defName>
@@ -73,7 +65,6 @@
     <labelFemale>HotSis</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_CuckBakaPartner</inverse>
   </PawnRelationDef>
   <PawnRelationDef>
     <defName>RCQ_CuckBakaPartner</defName>
@@ -81,6 +72,5 @@
     <labelFemale>CuckBaka</labelFemale>
     <importance>20</importance>
     <opinionOffset>0</opinionOffset>
-    <inverse>RCQ_HotSisPartner</inverse>
   </PawnRelationDef>
 </Defs>
