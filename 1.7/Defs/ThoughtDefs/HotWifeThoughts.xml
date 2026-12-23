@@ -93,9 +93,9 @@
   <ThoughtDef><defName>HW_PregnancyWifeMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
     <stages><li><label>Pregnant not by my husband</label><description>I'm carrying another man's child, and I love it.</description><baseMoodEffect>25</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_PregnancyFatherMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Another man's woman got pregnant by me</label><baseMoodEffect>20</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Another man's woman got pregnant by me</label><description>She's carrying my child. Even knowing she has a husband, I'm thrilled to be the father.</description><baseMoodEffect>20</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_PregnancyHusbandMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>My love is pregnant by another</label><baseMoodEffect>-25</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>My love is pregnant by another</label><description>I always pictured us expecting a child together. It hurts knowing the father is someone else.</description><baseMoodEffect>-25</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_PregnancyWifeToHusband</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
     <stages><li><label>He's still my favorite</label><baseOpinionOffset>20</baseOpinionOffset></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_PregnancyWifeToFather</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
@@ -113,11 +113,11 @@
   <!-- BIRTH (PRESERVED)                          -->
   <!-- ========================================== -->
   <ThoughtDef><defName>HW_BirthWifeMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Gave birth to a child not by my husband</label><baseMoodEffect>35</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Gave birth to a child not by my husband</label><description>The baby is here! I know what this means for my marriage, but right now I'm overjoyed.</description><baseMoodEffect>35</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_BirthFatherMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Another man's woman gave birth to my child</label><baseMoodEffect>30</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Another man's woman gave birth to my child</label><description>She gave birth to my child. Whatever her husband thinks of me, I'm proud to be a father.</description><baseMoodEffect>30</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_BirthHusbandMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>My love gave birth to another's child</label><baseMoodEffect>-35</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>My love gave birth to another's child</label><description>I thought I'd made peace with it. Seeing my wife with another man's baby brought it all back.</description><baseMoodEffect>-35</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_BirthWifeToHusband</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
     <stages><li><label>He stayed by my side</label><baseOpinionOffset>25</baseOpinionOffset></li></stages></ThoughtDef>
   <ThoughtDef><defName>HW_BirthWifeToFather</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>

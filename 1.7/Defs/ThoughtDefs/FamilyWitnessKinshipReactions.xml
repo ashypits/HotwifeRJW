@@ -348,11 +348,11 @@
   <!-- PREGNANCY / BIRTH (family)                 -->
   <!-- ========================================== -->
   <ThoughtDef><defName>FWQ_PregnancyWomanMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Pregnant by another man</label><baseMoodEffect>25</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Pregnant by another man</label><description>I know this will cause a stir in the family, but I can't stop smiling about the baby.</description><baseMoodEffect>25</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_PregnancyFatherMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>She's carrying my child</label><baseMoodEffect>20</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>She's carrying my child</label><description>She's expecting my child. I keep wondering who the baby will take after.</description><baseMoodEffect>20</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_PregnancyWitnessMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Heavy family news</label><baseMoodEffect>-25</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Heavy family news</label><description>Ever since I heard about the pregnancy, I've been dreading the next family gathering.</description><baseMoodEffect>-25</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_PregnancyWomanToFather</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
     <stages><li><label>Father of the unborn child</label><baseOpinionOffset>30</baseOpinionOffset></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_PregnancyWomanToWitness</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
@@ -367,11 +367,11 @@
     <stages><li><label>Because of him there's discord in our family</label><baseOpinionOffset>-40</baseOpinionOffset></li></stages></ThoughtDef>
 
   <ThoughtDef><defName>FWQ_BirthWomanMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>Gave birth to another man's child</label><baseMoodEffect>35</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>Gave birth to another man's child</label><description>After all that waiting, I finally got to hold my baby. What a day!</description><baseMoodEffect>35</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_BirthFatherMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>My child was born</label><baseMoodEffect>30</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>My child was born</label><description>My child is here! I can't wait to see that little face again.</description><baseMoodEffect>30</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_BirthWitnessMood</defName><thoughtClass>Thought_Memory</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
-    <stages><li><label>The birth of the child intensified the family conflict</label><baseMoodEffect>-35</baseMoodEffect></li></stages></ThoughtDef>
+    <stages><li><label>The birth of the child intensified the family conflict</label><description>I hoped the birth would bring us back together. Now the family is more divided than ever.</description><baseMoodEffect>-35</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_BirthWomanToFather</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>
     <stages><li><label>Father of my child</label><baseOpinionOffset>40</baseOpinionOffset></li></stages></ThoughtDef>
   <ThoughtDef><defName>FWQ_BirthWomanToWitness</defName><thoughtClass>Thought_MemorySocial</thoughtClass><durationDays>30</durationDays><stackLimit>1</stackLimit>

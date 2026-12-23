@@ -31,9 +31,9 @@
     <stages><li><label>Our agreements are working</label><description>My personal freedom is consistent with our relationship.</description><baseMoodEffect>4</baseMoodEffect></li></stages>
   </ThoughtDef>
   <ThoughtDef><defName>RCQ_WitnessedBetrayal</defName><thoughtClass>Thought_Memory</thoughtClass>
-    <durationDays>4</durationDays><stackLimit>1</stackLimit><stages><li><label>Witnessed betrayal</label><baseMoodEffect>-12</baseMoodEffect></li></stages></ThoughtDef>
+    <durationDays>4</durationDays><stackLimit>1</stackLimit><stages><li><label>Witnessed betrayal</label><description>I saw someone break a promise to their partner. I wish I hadn't been there.</description><baseMoodEffect>-12</baseMoodEffect></li></stages></ThoughtDef>
   <ThoughtDef><defName>RCQ_BetrayalOpinion</defName><thoughtClass>Thought_MemorySocial</thoughtClass>
     <durationDays>10</durationDays><stackLimit>1</stackLimit><stages><li><label>Broke trust</label><baseOpinionOffset>-15</baseOpinionOffset></li></stages></ThoughtDef>
   <ThoughtDef><defName>RCQ_ApprovedWitness</defName><thoughtClass>Thought_Memory</thoughtClass>
-    <durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>Agreements are being upheld</label><baseMoodEffect>3</baseMoodEffect></li></stages></ThoughtDef>
+    <durationDays>2</durationDays><stackLimit>1</stackLimit><stages><li><label>Agreements are being upheld</label><description>It's a relief to see everyone sticking to what they agreed on.</description><baseMoodEffect>3</baseMoodEffect></li></stages></ThoughtDef>
 </Defs>
